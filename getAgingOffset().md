@@ -11,5 +11,5 @@ This function returns the contents of the aging offset register.  While the DS32
         delay(1000);
       } // of loop until device is located
      Serial.print("Aging register contents is ");
-     Serial.println(DS3231M.getAgingOffset);
+     Serial.println(DS3231M.getAgingOffset());
     ...
