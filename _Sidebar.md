@@ -17,8 +17,8 @@
 [setAgingOffset()](https://github.com/SV-Zanshin/DS3231M/wiki/setAgingOffset())  
 [weekdayRead()](https://github.com/SV-Zanshin/DS3231M/wiki/weekdayRead())  
 [weekdayWrite()](https://github.com/SV-Zanshin/DS3231M/wiki/weekdayWrite())  
-[pinAlarm()](https://github.com/SV-Zanshin/DS3231M/wiki/PinAlarm())  
-[pinSquareWave()](https://github.com/SV-Zanshin/DS3231M/wiki/PinSquareWave())  
+[pinAlarm()](https://github.com/SV-Zanshin/DS3231M/wiki/pinAlarm())  
+[pinSquareWave()](https://github.com/SV-Zanshin/DS3231M/wiki/pinSquareWave())  
 ## Public Variables
 -none-    
 ## Example Programs
