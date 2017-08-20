@@ -1,4 +1,4 @@
-This function sets the "INT/SQW" pin on the DS3231M to pull high when an alarm goes off. The flag in [isAlarm()](https://github.com/SV-Zanshin/DS3231M/wiki/isAlarm()) will still be set when the alarm is triggered.
+This function sets the "INT/SQW" pin on the DS3231M to pull high when an alarm goes off. The flag in [isAlarm()](https://github.com/SV-Zanshin/DS3231M/wiki/isAlarm()) will still be set when the alarm is triggered. If [pinSquareWave](https://github.com/SV-Zanshin/DS3231M/wiki/pinSquareWave()) was set that functionality is turned off by this call.
 
 ***
 
@@ -13,7 +13,7 @@ This function sets the "INT/SQW" pin on the DS3231M to pull high when an alarm g
         delay(1000);
       } // of loop until device is located
      uint8_t alarmType;
-     DS3231M.pinAlarm
+     DS3231M.pinAlarm();
      DS3231M.setAlarm(secondsMinutesHoursDateMatch,DateTime(2017,8,5,18,30,0)); // 18:30:00 on 2017-08-05
      while (!DS3231M.isAlarm()); // loop until the alarm is triggered
      DS3231M.clearAlarm(); // Turn off the alarm
