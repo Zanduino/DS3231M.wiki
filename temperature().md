@@ -1,4 +1,4 @@
-This function returns the internal temperature of the DS3231M chip. Since this is affected by the temperature of the PCB as well as through the self-heating of the chip itself it will read higher than ambient temperatures. The value is returned in °C times 100, so 27.5°C returns as "2750". This is done so that the accuracy of 0.25°C is maintained while not having to resort to floating point variables.
+This function returns the internal temperature of the DS3231M chip as a 32-bit integer in deci-degrees Celsius. This is °C times 100, so 27.5°C returns as "2750". This is done so that the accuracy of 0.25°C is maintained while not having to resort to floating point variables. The reading is affected by the temperature of the PCB that the DS3231M is affixed to as well as through the die self-heating and this value will read higher than ambient temperatures.
 ***
 
 ### Example:
