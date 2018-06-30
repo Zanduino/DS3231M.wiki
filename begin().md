@@ -1,4 +1,8 @@
+## begin([I2CSpeed]);
+
 This function must be called to initialize the DS3231M. The optional boolean return value is set to false if the DS3231M is not detected otherwise it returns true. 
+
+By default the bus speed speed is 100KHz ("I2C_STANDARD_MODE") but optionally the speed can be increased to 400KHz using the optional "I2CSpeed" parameter value of "I2C_FAST_MODE".
 ***
 
 ### Example:
