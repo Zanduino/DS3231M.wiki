@@ -9,6 +9,7 @@
 [adjust()](https://github.com/SV-Zanshin/DS3231M/wiki/adjust())  
 [now()](https://github.com/SV-Zanshin/DS3231M/wiki/now())  
 [temperature()](https://github.com/SV-Zanshin/DS3231M/wiki/temperature())  
+[isStopped()](https://github.com/SV-Zanshin/DS3231M/wiki/isStopped())  
 [setAlarm()](https://github.com/SV-Zanshin/DS3231M/wiki/setAlarm())  
 [isAlarm()](https://github.com/SV-Zanshin/DS3231M/wiki/isAlarm())  
 [clearAlarm()](https://github.com/SV-Zanshin/DS3231M/wiki/clearAlarm())  
