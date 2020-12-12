@@ -1,4 +1,4 @@
-This function returns true when an alarm has been triggered. The condition remains true until either [clearAlarm()](https://github.com/SV-Zanshin/DS3231M/wiki/clearAlarm()) or [setAlarm()](https://github.com/SV-Zanshin/DS3231M/wiki/setAlarm()) has been called.
+This function returns true when an alarm has been triggered. The condition remains true until either [clearAlarm()](https://github.com/Zanduino/DS3231M/wiki/clearAlarm()) or [setAlarm()](https://github.com/Zanduino/DS3231M/wiki/setAlarm()) has been called.
 
 ***
 

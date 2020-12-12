@@ -2,7 +2,7 @@ Sample Arduino sketch to demonstrate setting, reading and calibrating an attache
 
 # Sample circuit
 The image below shows the breadboard layout that I used for this sample program.
-<img src="https://github.com/SV-Zanshin/DS3231M/blob/master/Images/DS3231M_bb.png" width="60%" align="center" /><br>
+<img src="https://github.com/Zanduino/DS3231M/blob/master/Images/DS3231M_bb.png" width="60%" align="center" /><br>
 
 ## Program Overview
 The sketch has been tested on Arduino Micro and ATMega 2560 and uses the serial port at 115200 baud. It starts off by initializing the serial interface and instantiates and initializes the DS3231M with the date/time that the library was pre-compiled (note that this might be earlier than when the sketch was compiled, which can lead to confusion). The sketch makes use of the sprintf() function to print out the date/time since this function allows formatting leading zeroes, which the Serial.print() function does not. The program outputs the date/time to the display every second and also toggles the Arduino builtin LED every second.

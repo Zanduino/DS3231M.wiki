@@ -1,4 +1,4 @@
-Function sets the value of the DS3231M's day-of-week setting to a number between 1 and 7, values outside of this range are ignored. This value is user-settable and is set by default in the [adjust()](https://github.com/SV-Zanshin/DS3231M/wiki/adjust()) function to a value for the date where Monday equates to 1 and Sunday equates to 7. The value can be read using [weekdayRead()](https://github.com/SV-Zanshin/DS3231M/wiki/weekdayRead()). Changing this value doesn't affect the RTC's DateTime value as the day-of-week is not used in any calculations.
+Function sets the value of the DS3231M's day-of-week setting to a number between 1 and 7, values outside of this range are ignored. This value is user-settable and is set by default in the [adjust()](https://github.com/Zanduino/DS3231M/wiki/adjust()) function to a value for the date where Monday equates to 1 and Sunday equates to 7. The value can be read using [weekdayRead()](https://github.com/Zanduino/DS3231M/wiki/weekdayRead()). Changing this value doesn't affect the RTC's DateTime value as the day-of-week is not used in any calculations.
 
 ***
 

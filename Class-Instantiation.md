@@ -1,4 +1,4 @@
-The DS3231M class has no parameters. It uses [I2C](https://www.arduino.cc/en/Reference/Wire) where the 2 pins are predefined and the DS3231M has a fixed I2C address. Instantiating the class does not check to see if the DS3231M is  present, that is done as part of the [begin()](https://github.com/SV-Zanshin/DS3231M/wiki/begin()) method.
+The DS3231M class has no parameters. It uses [I2C](https://www.arduino.cc/en/Reference/Wire) where the 2 pins are predefined and the DS3231M has a fixed I2C address. Instantiating the class does not check to see if the DS3231M is  present, that is done as part of the [begin()](https://github.com/Zanduino/DS3231M/wiki/begin()) method.
 
 ***
 

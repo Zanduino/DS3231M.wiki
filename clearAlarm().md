@@ -1,4 +1,4 @@
-This function is called to reset the state of the alarm queried with [isAlarm()](https://github.com/SV-Zanshin/DS3231M/wiki/isAlarm()) and set with [setAlarm()](https://github.com/SV-Zanshin/DS3231M/wiki/setAlarm()). The flag is also cleared when a new alarm is set.
+This function is called to reset the state of the alarm queried with [isAlarm()](https://github.com/Zanduino/DS3231M/wiki/isAlarm()) and set with [setAlarm()](https://github.com/Zanduino/DS3231M/wiki/setAlarm()). The flag is also cleared when a new alarm is set.
 
 ***
 

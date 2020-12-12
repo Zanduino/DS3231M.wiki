@@ -1,8 +1,8 @@
 SetAlarm(alarmType, alarmDate [,alarmState])
 ***
-This function is called to set an alarm. The state of the alarm is checked with [isAlarm()](https://github.com/SV-Zanshin/DS3231M/wiki/isAlarm()).
+This function is called to set an alarm. The state of the alarm is checked with [isAlarm()](https://github.com/Zanduino/DS3231M/wiki/isAlarm()).
 
-The function is called with a key value for the alarm type to be set followed by a [dateTimeClass](https://github.com/SV-Zanshin/DS3231M/wiki/DateTimeClass) containing the time when the alarm should go off. The "alarmState" is an optional parameter which defaults to "true" and specifies if the alarm is to be activated once set.
+The function is called with a key value for the alarm type to be set followed by a [dateTimeClass](https://github.com/Zanduino/DS3231M/wiki/DateTimeClass) containing the time when the alarm should go off. The "alarmState" is an optional parameter which defaults to "true" and specifies if the alarm is to be activated once set.
 
 
 

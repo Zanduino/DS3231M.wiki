@@ -1,4 +1,4 @@
-This function sets the "INT/SQW" pin on the DS3231M to output a 1Hz square wave. This disables the setting of  [pinAlarm()](https://github.com/SV-Zanshin/DS3231M/wiki/pinAlarm()).
+This function sets the "INT/SQW" pin on the DS3231M to output a 1Hz square wave. This disables the setting of  [pinAlarm()](https://github.com/Zanduino/DS3231M/wiki/pinAlarm()).
 
 ***
 
