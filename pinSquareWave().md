@@ -1,5 +1,12 @@
 This function sets the "INT/SQW" pin on the DS3231M to output a 1Hz square wave. This disables the setting of  [pinAlarm()](https://github.com/Zanduino/DS3231M/wiki/pinAlarm()).
+{Update Version 1.0.7} This function now accepts an optional parameter, "rate". If not used it works as before, setting a 1Hz square wave output on both the DS3231M and the DS3231 chips.  If the "rate" is specified for the DS3231M it always sets a 1Hz signal, but on the DS3231 it will set the output to the following values:
 
+|Value|Rate|
+|-----|----|
+|0| 1Hz |
+|1| 1.024kHz |
+|2| 2.048kHz |
+|3| 4.096kHz  |
 ***
 
 ### Example:
